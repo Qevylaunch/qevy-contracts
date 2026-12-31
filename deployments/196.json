@@ -1,0 +1,44 @@
+{
+  "version": "v3.4-audited-0.5-2-4-mother10-90-thirdparty5-5-90-dualsigner",
+  "network": "X Layer Mainnet",
+  "chainId": 196,
+  "deployedAt": "2026-12-31T07:34:12.372Z",
+  "deployer": "0x40276dEe685A213E4C9178404B9aB8C957BC8a12",
+  "gateSigner": "0xA565D407c599cbB6052b2678DCb3d8E3d7e816D8",
+  "gateSignerBackup": "0x07b6c95Dd8B13B274dd8e807B3A3f4C2Dd2Df361",
+  "taxModel": {
+    "pqHumanWebsite": "0.5%",
+    "okxWalletDexRoute": "2.0%",
+    "tradingBotDefault": "4.0% (3%-8% configurable)",
+    "motherCoinSplit": "10% DEV Treasury / 90% Auto-Buyback & Burn $QEVY",
+    "thirdPartySplit": "10% Protocol (5% $QEVY Burn + 5% DEV Treasury) + 90% Creator Choice (100/0, 75/25, 50/50, 0/100)"
+  },
+  "contracts": {
+    "PQVerifier": "0x8dD705184fb955b8B9485BB60F5F11cA4c32F4d5",
+    "AaveV3YieldAdapter": "0x0A159aCB7f24B890E60F9559B958f564c8746D6e",
+    "QevyVaultDeployer": "0x2b0F246Eba8405a9C5Bf85b72e20AbE19882fd21",
+    "QevyReserveVaultImplementation": "0x887b30C14F8b02535B011f0Ee14A6e07298E7DD0",
+    "QevyFactory": "0x5EfC91415eDd3Ba621db6D70Fa64682eA6193d4D",
+    "QevyFlywheelTreasury": "0xceC70a3f83d0280C926cc411EE9a1421089f0FE1",
+    "QevyV4TaxHook": "0x1d4675c2CcA3D02c3B818724a03F5855D709A8CC",
+    "PQHumanPassport": "0x612C9Fd634BFaFC8405d11226202C2f0Dbcd2f0f"
+  },
+  "create2": {
+    "proxy": "0x4e59b44847b379578588920cA78FbF26c0B4956C",
+    "v4TaxHookSalt": "0x0000000000000000000000000000000000000000000000000000000000000818"
+  },
+  "cost": {
+    "okbSpent": "0.000386186839309341",
+    "devOkbRemaining": "0.725178757914656288"
+  },
+  "transactions": {
+    "PQVerifier": "0x4a48e2ab4f17d0eb96bd7f2235a654c528bf0f75dff60c80d2d81d266797913b",
+    "AaveV3YieldAdapter": "0xd32ad4db0ca80d8c21e6b7852b563c0ca7368de76361d261ea5c7c35e7235148",
+    "QevyVaultDeployer": "0xea10ee39eb71f26d0482c7ff0f7339ce014666e0332186d06c487ecf1acab8b1",
+    "QevyFactory": "0x3b405ec29e16e7f2bd02f407070997f7f7a1e93d70cb5335bebbbe6a855ce4ab",
+    "QevyV4TaxHook": "0x9dc22df06bdecec5c5205eb7b6f7a9bb7cd981e2355e2795fe69942e966729e1",
+    "PQHumanPassport": "0x7d188da3a482d3eb81a34dd70c8b4cbb758e82d559b2d47159e8ff2162c31795",
+    "bindPQPassport": "0x80cad634bd66c9974f2736da982c3b287fa4c0b25d080939d8783d085b660df8",
+    "setV4TaxHook": "0x9420bb05dfb019a8292c5f360b6e9aede4cdf086d4b53b7b8250b9ec855a4c40"
+  }
+}
